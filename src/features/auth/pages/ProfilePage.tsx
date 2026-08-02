@@ -27,6 +27,7 @@ export const ProfilePage: React.FC = () => {
     );
   }
 
+  
   return (
     <div className="min-h-screen bg-[#0D0E1A] text-white p-6">
       <div className="max-w-xl mx-auto bg-[#16182E] border border-gray-800 p-8 rounded-2xl shadow-2xl">
