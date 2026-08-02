@@ -16,3 +16,20 @@ export interface AuthResponse {
   data?: string; // Puede ser un token u otro dato relevante
 }
 
+// DTO para enviar credenciales
+export interface LoginDTO {
+  email: string;
+  password: string;
+}
+
+// Estructura de la respuesta del servidor al autenticar
+export interface LoginResponse {
+  accessToken: string;
+  user: {
+    id: string;
+    firstName: string;
+    lastName: string;
+    email: string;
+    role: 'CLIENT' | 'ADMIN';
+  };
+}
