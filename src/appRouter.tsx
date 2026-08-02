@@ -1,12 +1,12 @@
-import { createBrowserRouter } from "react-router";
+import React from 'react';
+import { Routes, Route } from 'react-router-dom';
+import { RegisterPage } from './features/auth/pages/RegisterPages'; // Importación organizada
 
-export const appRouter = createBrowserRouter([
-  {
-    path: "/",
-    element: <div>Hello World</div>,
-  },
-  {
-    path: "/auth",
-    element: 'Renderizar aqui tus rutas de auth'
-  }
-]);
+export const AppRouter: React.FC = () => {
+  return (
+    <Routes>
+      <Route path="/register" element={<RegisterPage />} />
+      {/* Las demás rutas... */}
+    </Routes>
+  );
+};
